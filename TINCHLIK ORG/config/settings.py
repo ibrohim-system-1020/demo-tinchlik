@@ -7,7 +7,13 @@ SECRET_KEY = 'django-insecure-z8hw^g@7+sy3f-$+ysr@7aj_4olls3!7eorkc8zhd(-l38#gmx
 
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    "127.0.0.1",
+    "localhost",
+    ".vercel.app",
+    "tinchlik.online",
+    "www.tinchlik.online",
+]
 
 
 
